@@ -183,3 +183,6 @@ body {
   color: #3b2410;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7), inset 0 0 40px rgba(110, 70, 20, 0.45);
 }
+
+/* Accessibilite mobile : le pinch zoom reste possible sur la surface de jeu. */
+canvas, .touch-none { touch-action: pinch-zoom !important; }
